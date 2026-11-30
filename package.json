@@ -35,7 +35,7 @@
     "homepage": "https://github.com/horiuchi/dtsgenerator",
     "repository": {
         "type": "git",
-        "url": "git@github.com:horiuchi/dtsgenerator.git"
+        "url": "git+https://github.com/anttiviljami/dtsgenerator.git"
     },
     "bugs": {
         "url": "https://github.com/horiuchi/dtsgenerator/issues"
