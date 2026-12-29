@@ -47,7 +47,7 @@
         "commander": "^11.1.0",
         "cross-fetch": "^4.0.0",
         "debug": "^4.3.4",
-        "glob": "^10.3.10",
+        "glob": "^15.0.19",
         "http-proxy-agent": "^7.0.0",
         "https-proxy-agent": "^7.0.2",
         "js-yaml": "^4.1.0",
@@ -55,10 +55,10 @@
         "typescript": "^5.2.2"
     },
     "devDependencies": {
-        "@dtsgenerator/do-nothing": "^2.6.0",
+        "@dtsgenerator/do-nothing": "^4.0.1",
         "@dtsgenerator/eslint-config": "^0.6.7",
-        "@dtsgenerator/replace-namespace": "^1.6.0",
-        "@dtsgenerator/single-quote": "^1.7.0",
+        "@dtsgenerator/replace-namespace": "^2.0.1",
+        "@dtsgenerator/single-quote": "^2.0.1",
         "@istanbuljs/nyc-config-typescript": "^1.0.2",
         "@types/debug": "^4.1.10",
         "@types/glob": "^8.1.0",
@@ -72,7 +72,7 @@
         "mocha": "^10.2.0",
         "nyc": "^15.1.0",
         "prettier": "^3.0.3",
-        "rimraf": "^5.0.5",
+        "rimraf": "^6.1.7",
         "source-map-support": "^0.5.21",
         "ts-node": "^10.9.1"
     },
